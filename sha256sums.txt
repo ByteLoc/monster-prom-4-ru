@@ -1,0 +1,2 @@
+ff81c87b9dece46863b90fcdee649063637e7626d63a6f2026185700a5e58c43  Monster_Prom_4_RU_v1.0.0_Linux_Native.zip
+089126270ba7e4f674a6db741ee6d2632a7dc5c51b3c69fc79783a65912f891a  Monster_Prom_4_RU_v1.0.0_Win_Proton.zip
