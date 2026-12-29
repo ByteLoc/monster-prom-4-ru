@@ -1,6 +1,6 @@
 # Monster Prom 4: Monster Con — Русификатор (v1.0.0)
 
-Автор: **ByteLoc Studio** ([Boosty](https://boosty.to) | [GitHub](https://github.com))
+Автор: **ByteLoc Studio** ([Boosty](https://boosty.to/bytelocstudio) | [GitHub](https://github.com/ByteLoc))
 
 ## О переводе
 
